@@ -16,6 +16,16 @@ mysterious dimensions. Written in Rust with [Macroquad](https://macroquad.rs).
 - Character customiser with the two default skins (Wayfinder, Riftbound) and colour selection
 - Settings: mouse sensitivity, field of view, render distance
 
+## Download
+
+Single-file download of the full source:
+[riftwild-v0.1.0-source.zip](riftwild-v0.1.0-source.zip) — unpack and run:
+
+```bash
+cd riftwild
+cargo run --release
+```
+
 ## Build and run
 
 ```bash
